@@ -12,9 +12,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
-    <link rel="stylesheet" href="style.css?v=202612092349">
-    <link rel="stylesheet" href="theme.css?v=202612092349">
-    <link rel="stylesheet" href="design.css?v=202612092349">
+    <link rel="stylesheet" href="style.css?v=202612092358">
+    <link rel="stylesheet" href="theme.css?v=202612092358">
+    <link rel="stylesheet" href="design.css?v=202612092358">
 </head>
 <body>
     <header class="site-header">
@@ -138,15 +138,24 @@
 
             <!-- 2-ustun: Asosiy bölimlar navigatsiyasi -->
             <div class="footer-col footer-links-col">
-                <h4 class="footer-title" id="footerQuickTitle">Asosiy Bölimlar</h4>
+                <h4 class="footer-title" id="footerQuickTitle">Kurs böğlimlari</h4>
                 <ul class="footer-links-list">
-                    <li><a href="#" onclick="selectCategory('lists'); window.scrollTo({top:0, behavior:'smooth'}); return false;">📋 Röyxatlar (Linked Lists)</a></li>
-                    <li><a href="#" onclick="selectCategory('stacks'); window.scrollTo({top:0, behavior:'smooth'}); return false;">📚 Steklar (Stacks)</a></li>
-                    <li><a href="#" onclick="selectCategory('queues'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔄 Navbat va Dek (Queues & Deque)</a></li>
-                    <li><a href="#" onclick="selectCategory('sorting'); window.scrollTo({top:0, behavior:'smooth'}); return false;">⚡ Saralaş algoritmlari (Sorting)</a></li>
-                    <li><a href="#" onclick="selectCategory('searching'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔍 Qidiruv algoritmlari (Searching)</a></li>
-                    <li><a href="#" onclick="selectCategory('binary_tree'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🌳 Binar daraxtlar (Binary Trees)</a></li>
-                    <li><a href="#" onclick="selectCategory('graphs'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🌐 Graflar va Qidiriş (Graphs BFS/DFS)</a></li>
+                    <li class="ft-group">Çiziqli tuzilmalar</li>
+                    <li><a href="#" onclick="selectCategory('lists'); window.scrollTo({top:0, behavior:'smooth'}); return false;">📋 Röyxatlar</a></li>
+                    <li><a href="#" onclick="selectCategory('stack'); window.scrollTo({top:0, behavior:'smooth'}); return false;">📚 Stek</a></li>
+                    <li><a href="#" onclick="selectCategory('queue'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔄 Navbat va dek</a></li>
+                    <li class="ft-group">Algoritmlar</li>
+                    <li><a href="#" onclick="selectCategory('sorting'); window.scrollTo({top:0, behavior:'smooth'}); return false;">⚡ Saralaş</a></li>
+                    <li><a href="#" onclick="selectCategory('recursion'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔁 Rekursiya</a></li>
+                    <li><a href="#" onclick="selectCategory('searching'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔍 Qidiruv algoritmlari</a></li>
+                    <li class="ft-group">Daraxtlar</li>
+                    <li><a href="#" onclick="selectCategory('binary_tree'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🌲 Binar daraxtlar</a></li>
+                    <li><a href="#" onclick="selectCategory('non_binary_tree'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🌳 No-binar daraxtlar</a></li>
+                    <li class="ft-group">Xeşlaş va graflar</li>
+                    <li><a href="#" onclick="selectCategory('hashing'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🔑 Xeşlaş</a></li>
+                    <li><a href="#" onclick="selectCategory('graphs'); window.scrollTo({top:0, behavior:'smooth'}); return false;">🕸️ Graflar (BFS / DFS)</a></li>
+                    <li class="ft-group">Materiallar</li>
+                    <li><a href="#" onclick="document.getElementById('materialsModalBtn').click(); return false;">📦 Dars materiallari</a></li>
                 </ul>
             </div>
 
@@ -217,11 +226,11 @@
         </div>
     </div>
 
-    <script src="topics-data.js?v=202612092349"></script>
-    <script src="theory-data.js?v=202612092349"></script>
-    <script src="materials-data.js?v=202612092349"></script>
-    <script src="script.js?v=202612092349"></script>
-    <script src="extra-codes.js?v=202612092349"></script>
-    <script src="extra-topics.js?v=202612092349"></script>
+    <script src="topics-data.js?v=202612092358"></script>
+    <script src="theory-data.js?v=202612092358"></script>
+    <script src="materials-data.js?v=202612092358"></script>
+    <script src="script.js?v=202612092358"></script>
+    <script src="extra-codes.js?v=202612092358"></script>
+    <script src="extra-topics.js?v=202612092358"></script>
 </body>
 </html>

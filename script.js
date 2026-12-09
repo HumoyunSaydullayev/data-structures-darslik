@@ -165,7 +165,7 @@ const UI_DICT = {
         overflow: "Navbat töla (Overflow)!",
         underflow: "Navbat böş (Underflow)!",
         authorBio: "Öqituvçi & Dasturiy ta'minot muhandisi. Ma'lumotlar tuzilmasi va algoritmlarni interaktiv hamda vizual uslubda örganiş platformasi muallifi.",
-        quickTopics: "Asosiy Bölimlar",
+        quickTopics: "Kurs böğlimlari",
         connectWithMe: "Boğlaniş va Ijtimoiy Tarmoqlar",
         socialDesc: "Savol, taklif va mulohazalar uçun quyidagi tarmoqlar orqali boğlanişingiz mumkin:",
         copyright: "",
