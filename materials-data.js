@@ -217,7 +217,7 @@ const LECTURE_MATERIALS = {
         title: {
             uz: "17,18-Ma'ruza: Qidiruv algoritmlari (Searching Algorithms)",
         },
-        pptx: "materials/lectures/17,18-Ma'ruza (Qidiruv algoritmlari).pptx",
+        pptx: "materials/lectures/17,18-ma'ruza (Qidiruv algoritmlari).pptx",
         pptxName: "17,18-Ma'ruza (Qidiruv algoritmlari).pptx",
         pptxLabel: "17,18-Ma'ruza (Qidiruv algoritmlari).pptx",
         zip: "materials/codes/17,18-Ma'ruza (Qidiruv algoritmlari)/kodlar.zip",
