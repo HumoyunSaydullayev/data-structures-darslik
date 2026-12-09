@@ -1,0 +1,207 @@
+/* =====================================================================
+   YANGI DIZAYN QATLAMI (2026-12)
+   style.css dan keyin ulanadi: ranglar, şrift, kartalar va tugmalarni
+   yangilaydi. Kun va tun rejimi bir xil tokenlardan foydalanadi.
+   ===================================================================== */
+:root {
+    --bg-color: #f4f6fb;
+    --header-bg: rgba(255, 255, 255, .82);
+    --card-bg: #ffffff;
+    --border-color: #e3e7f1;
+    --text-color: #111827;
+    --text-muted: #5b6478;
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --primary-light: #eef0ff;
+    --secondary: #7c3aed;
+    --success: #059669;
+    --success-hover: #047857;
+    --danger: #e11d48;
+    --warning: #d97706;
+    --bar-color: #6366f1;
+    --bar-comparing: #f59e0b;
+    --bar-swapping: #f43f5e;
+    --bar-sorted: #10b981;
+    --node-bg: #ffffff;
+    --node-border: #6366f1;
+    --grad: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    --grad-success: linear-gradient(135deg, #059669 0%, #10b981 100%);
+    --grad-danger: linear-gradient(135deg, #e11d48 0%, #f43f5e 100%);
+    --ring: 0 0 0 3px rgba(79, 70, 229, .22);
+    --card-shadow: 0 1px 2px rgba(17, 24, 39, .04), 0 8px 24px -12px rgba(30, 27, 75, .14);
+    --card-shadow-hover: 0 2px 4px rgba(17, 24, 39, .05), 0 16px 32px -14px rgba(30, 27, 75, .22);
+    --radius: 16px;
+    --font: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --mono: 'JetBrains Mono', Consolas, 'Courier New', monospace;
+}
+
+[data-theme="dark"] {
+    --bg-color: #0a0f1e;
+    --header-bg: rgba(12, 18, 36, .82);
+    --card-bg: #111a2e;
+    --border-color: #222c47;
+    --text-color: #e7ebf5;
+    --text-muted: #9aa4bd;
+    --primary: #8b93ff;
+    --primary-hover: #a5abff;
+    --primary-light: rgba(139, 147, 255, .13);
+    --secondary: #a78bfa;
+    --success: #34d399;
+    --success-hover: #10b981;
+    --danger: #fb7185;
+    --warning: #fbbf24;
+    --bar-color: #818cf8;
+    --node-bg: #111a2e;
+    --node-border: #8b93ff;
+    --grad: linear-gradient(135deg, #5b5bf0 0%, #8b5cf6 100%);
+    --grad-success: linear-gradient(135deg, #047857 0%, #059669 100%);
+    --grad-danger: linear-gradient(135deg, #be123c 0%, #e11d48 100%);
+    --ring: 0 0 0 3px rgba(139, 147, 255, .3);
+    --card-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px -14px rgba(0, 0, 0, .6);
+    --card-shadow-hover: 0 2px 4px rgba(0, 0, 0, .35), 0 18px 36px -14px rgba(0, 0, 0, .7);
+}
+
+/* ---------- Asos ---------- */
+body {
+    font-family: var(--font);
+    background-color: var(--bg-color);
+    background-image:
+        radial-gradient(900px 500px at -10% -10%, rgba(99, 102, 241, .10), transparent 60%),
+        radial-gradient(800px 500px at 110% 0%, rgba(14, 165, 233, .08), transparent 60%);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -.005em;
+}
+body[data-theme="dark"], [data-theme="dark"] body {
+    background-image:
+        radial-gradient(900px 500px at -10% -10%, rgba(99, 102, 241, .16), transparent 60%),
+        radial-gradient(800px 500px at 110% 0%, rgba(139, 92, 246, .10), transparent 60%);
+}
+::selection { background: rgba(99, 102, 241, .25); }
+* { scrollbar-color: color-mix(in srgb, var(--text-muted) 40%, transparent) transparent; }
+code, pre, kbd, .code-container pre, .code-container code { font-family: var(--mono); }
+
+/* ---------- Sarlavha ---------- */
+.primary-header, .nav-level-1-wrapper, .nav-level-2-wrapper {
+    background: var(--header-bg) !important;
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
+    backdrop-filter: saturate(180%) blur(14px);
+    border-color: var(--border-color) !important;
+}
+.brand-text {
+    font-weight: 800;
+    letter-spacing: -.02em;
+    background: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+#langSelect, select, #themeToggle {
+    background: var(--card-bg);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+#themeToggle:hover { background: var(--primary-light); border-color: var(--primary); }
+
+/* ---------- Mavzular tablari ---------- */
+.nav-tab-1 {
+    color: var(--text-muted);
+    font-weight: 600;
+    border-radius: 999px;
+    transition: background .2s, color .2s, box-shadow .2s, transform .2s;
+}
+.nav-tab-1:hover { color: var(--text-color); background: var(--primary-light); }
+.nav-tab-1.active {
+    background: var(--grad) !important;
+    color: #fff !important;
+    border-color: transparent !important;
+    box-shadow: 0 6px 16px -6px rgba(79, 70, 229, .6);
+}
+.nav-tab-2 {
+    border-radius: 999px;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    font-weight: 500;
+}
+.nav-tab-2:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
+.nav-tab-2.active {
+    background: var(--primary-light) !important;
+    color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    font-weight: 700;
+}
+
+/* ---------- Kartalar ---------- */
+.topic-info-card, .controls-bar, .visualization, .theory-panel, .code-container, .materials-modal-content, .modal-content {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius) !important;
+    box-shadow: var(--card-shadow);
+}
+.topic-info-card { position: relative; overflow: hidden; }
+.topic-info-card::before {
+    content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--grad);
+}
+.topic-info-card h2, .topic-info-card h1 { letter-spacing: -.02em; font-weight: 800; }
+.theory-panel-header { border-bottom-color: var(--border-color) !important; }
+
+/* ---------- Tugmalar ---------- */
+.btn-primary, .btn-success, .btn-danger, .btn-warning, .btn-secondary, .theory-toggle-pill {
+    border-radius: 10px !important;
+    font-weight: 600;
+    transition: transform .15s ease, box-shadow .2s ease, filter .2s ease, background .2s;
+}
+.btn-primary, .theory-toggle-pill { background: var(--grad) !important; color: #fff !important; border: 0 !important; box-shadow: 0 6px 14px -6px rgba(79, 70, 229, .55); }
+.btn-success { background: var(--grad-success) !important; color: #fff !important; border: 0 !important; box-shadow: 0 6px 14px -6px rgba(5, 150, 105, .55); }
+.btn-danger { background: var(--grad-danger) !important; color: #fff !important; border: 0 !important; box-shadow: 0 6px 14px -6px rgba(225, 29, 72, .5); }
+.btn-warning { color: #fff !important; }
+.btn-secondary { background: var(--card-bg) !important; color: var(--text-color) !important; border: 1px solid var(--border-color) !important; }
+.btn-secondary:hover:not(:disabled) { border-color: var(--primary) !important; color: var(--primary) !important; background: var(--primary-light) !important; }
+.btn-primary:hover:not(:disabled), .btn-success:hover:not(:disabled), .btn-danger:hover:not(:disabled), .btn-warning:hover:not(:disabled), .theory-toggle-pill:hover {
+    transform: translateY(-1px); filter: brightness(1.06);
+}
+button:disabled { filter: grayscale(.35); opacity: .5; box-shadow: none !important; }
+button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible { outline: none; box-shadow: var(--ring) !important; }
+
+/* ---------- Kiritiş maydonlari ---------- */
+.ctrl-input, .controls-bar input[type="number"], .controls-bar input[type="text"] {
+    background: var(--bg-color) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 10px !important;
+}
+.ctrl-input:focus { border-color: var(--primary) !important; box-shadow: var(--ring); }
+.controls-bar label, .controls-bar span, .controls-bar .ctrl-label { color: var(--text-muted); font-weight: 600; }
+input[type="range"] { accent-color: var(--primary); }
+
+/* ---------- Vizualizatsiya ---------- */
+.visualization {
+    background:
+        radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--text-muted) 18%, transparent) 1px, transparent 0) 0 0 / 22px 22px,
+        var(--card-bg);
+}
+.bar {
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, 0));
+    border-radius: 8px 8px 3px 3px;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, .25);
+}
+.viz-msg { border-radius: 12px; border-color: color-mix(in srgb, var(--primary) 45%, transparent); }
+
+/* ---------- Kod bloklari ---------- */
+.code-header { border-radius: var(--radius) var(--radius) 0 0; }
+.code-container pre { border-radius: 0 0 var(--radius) var(--radius); }
+[data-theme="dark"] .hljs-comment, [data-theme="dark"] .hljs-quote { color: #8b95ab !important; }
+
+/* ---------- Footer ---------- */
+.site-footer { border-top: 1px solid var(--border-color); }
+
+/* ---------- Harakatni kamaytiriş sozlamasi ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation-duration: .01ms !important; }
+}
+
+/* Tungi rejimda brauzerning öz elementlari (scrollbar, select) ham qorong'i bölsin */
+[data-theme="dark"] { color-scheme: dark; }
