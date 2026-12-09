@@ -96,7 +96,7 @@ code, pre, kbd, .code-container pre, .code-container code { font-family: var(--m
     background-clip: text;
     color: transparent;
 }
-#langSelect, select, #themeToggle {
+select, #themeToggle {
     background: var(--card-bg);
     color: var(--text-color);
     border: 1px solid var(--border-color);

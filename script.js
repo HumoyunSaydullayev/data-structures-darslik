@@ -3,7 +3,9 @@
 
 let currentCategory = "lists";
 let currentSubId = "singly";
-let currentLang = localStorage.getItem('kiut_dsa_lang') || 'uz';
+// Sayt faqat özbek tilida
+let currentLang = 'uz';
+localStorage.removeItem('kiut_dsa_lang');
 let darkMode = localStorage.getItem('kiut_dsa_theme') === 'dark';
 let isSorting = false;
 let isPaused = false;
@@ -101,7 +103,6 @@ const visualization = document.getElementById('visualization');
 const statusBadge = document.getElementById('statusBadge');
 const codeBlock = document.getElementById('codeBlock');
 const copyBtn = document.getElementById('copyBtn');
-const langSelect = document.getElementById('langSelect');
 const themeToggle = document.getElementById('themeToggle');
 
 // UI Dictionary
@@ -191,178 +192,6 @@ const UI_DICT = {
         showCppFiles: "C++ fayllar",
         modalTitle: "Dars Taqdimotlari va Manba Kodlari",
         modalDesc: "1–26-ma'ruzalar böyiça barça ma'ruzalar taqdimotlari (.pptx) va amaliy dasturiy kodlari (.cpp / .zip).",
-    },
-    en: {
-        platformTitle: "Data Structures & Algorithms",
-        assessmentBtn: "Assessment",
-        copy: "Copy Code",
-        copied: "Copied!",
-        valPlaceholder: "Value",
-        insertHash: "Insert",
-        searchHash: "Search",
-        slideExample: "Slide Example",
-        posPlaceholder: "Index",
-        addFirst: "Add First",
-        addLast: "Add Last",
-        insertAt: "Insert At",
-        deleteNode: "Delete",
-        push: "Push",
-        pop: "Pop",
-        peek: "Peek/Top",
-        enqueue: "Enqueue",
-        dequeue: "Dequeue",
-        pushFront: "Push Front",
-        pushRear: "Push Rear",
-        popFront: "Pop Front",
-        popRear: "Pop Rear",
-        insertTree: "Insert Node",
-        search: "Search",
-        inorder: "Inorder Traversal",
-        preorder: "Preorder",
-        postorder: "Postorder",
-        clear: "Clear",
-        generate: "New Array",
-        speed: "Speed:",
-        start: "Start",
-        stop: "Stop",
-        step: "Step",
-        foundAt: "Element {val} found at index {idx}!",
-        notFound: "Element {val} not found!",
-        sortedAll: "Sorting completed successfully!",
-        treeView: "Tree View",
-        boardView: "3-Array Table View",
-        insertWord: "Insert Word",
-        wordPlaceholder: "Word (e.g., apple)",
-        barView: "Classic Bars",
-        groupView: "Groups View",
-        swappedOrder: "swapped order",
-        level: "LEVEL",
-        sortedBadge: "SORTED",
-        pivotBadge: "Pivot",
-        gapPhase: "Gap h = {h}",
-        foundInList: "Value {val} found in list (index: {idx})",
-        notFoundInList: "Value {val} not found in list",
-        pause: "Pause",
-        resume: "Resume",
-        arraySize: "Array size:",
-        discs: "Number of discs:",
-        numN: "Number (N):",
-        overflow: "Queue Overflow!",
-        underflow: "Queue Underflow!",
-        authorBio: "Lecturer & Software Engineer. Creator of the interactive and visual learning platform for Data Structures and Algorithms.",
-        quickTopics: "Quick Topics",
-        connectWithMe: "Connect & Social Media",
-        socialDesc: "Feel free to connect for questions, feedback, and academic discussions via:",
-        copyright: "",
-        theory: "Theory",
-        theorySubtitle: "Real-world usage & analysis",
-        theoryTab: "Theory",
-        conceptTitle: "🎯 Concept & Definition",
-        appTitle: "💡 Real-World Applications",
-        complexityTitle: "⏱️ Complexity Analysis",
-        bestCase: "Best Case",
-        avgCase: "Average Case",
-        worstCase: "Worst Case",
-        spaceComp: "Auxiliary Space",
-        stepsTitle: "⚙️ Step-by-Step Logic",
-        prosTitle: "✅ Advantages",
-        consTitle: "⚠️ Limitations",
-        hideTheory: "Hide Panel",
-        showTheory: "Show Theory",
-        problemsBtn: "Problem Set",
-        materialsBtn: "Course Materials",
-        lectureBadge: "Lecture Materials",
-        downloadPptx: "Presentation (.pptx)",
-        downloadZip: "All Codes (.zip)",
-        showCppFiles: "C++ files",
-        modalTitle: "Lecture Presentations & Source Codes",
-        modalDesc: "All lecture presentations (.pptx) and C++ source code for lectures 1–26.",
-    },
-    ru: {
-        platformTitle: "Структуры данных и алгоритмы",
-        assessmentBtn: "Оценивание",
-        copy: "Скопировать",
-        copied: "Скопировано!",
-        valPlaceholder: "Знач.",
-        insertHash: "Вставить",
-        searchHash: "Найти",
-        slideExample: "Пример из слайда",
-        posPlaceholder: "Индекс",
-        addFirst: "В начало",
-        addLast: "В конец",
-        insertAt: "Вставить",
-        deleteNode: "Удалить",
-        push: "Push (В стек)",
-        pop: "Pop (Из стека)",
-        peek: "Вершина",
-        enqueue: "В очередь",
-        dequeue: "Из очереди",
-        pushFront: "В начало",
-        pushRear: "В конец",
-        popFront: "С начала",
-        popRear: "С конца",
-        insertTree: "Добавить",
-        search: "Поиск",
-        inorder: "Обход Inorder",
-        preorder: "Preorder",
-        postorder: "Postorder",
-        clear: "Очистить",
-        generate: "Новый массив",
-        speed: "Скорость:",
-        start: "Начать",
-        stop: "Остановить",
-        step: "Шаг",
-        foundAt: "Элемент {val} найден (индекс {idx})!",
-        notFound: "Элемент {val} не найден!",
-        sortedAll: "Сортировка успешно завершена!",
-        treeView: "Вид дерева",
-        boardView: "Табличное объяснение",
-        insertWord: "Вставить слово",
-        wordPlaceholder: "Слово (напр. яблоко)",
-        barView: "Классические столбцы",
-        groupView: "Вид групп",
-        swappedOrder: "порядок изменился",
-        level: "УРОВЕНЬ",
-        sortedBadge: "ОТСОРТИРОВАНО",
-        pivotBadge: "Опорный (Pivot)",
-        gapPhase: "Интервал (Gap) h = {h}",
-        foundInList: "Значение {val} найдено в списке (индекс: {idx})",
-        notFoundInList: "Значение {val} не найдено в списке",
-        pause: "Пауза",
-        resume: "Продолжить",
-        arraySize: "Размер массива:",
-        discs: "Число дисков:",
-        numN: "Число (N):",
-        overflow: "Очередь переполнена (Overflow)!",
-        underflow: "Очередь пуста (Underflow)!",
-        authorBio: "Преподаватель и инженер-программист. Создатель интерактивной платформы для визуального изучения структур данных и алгоритмов.",
-        quickTopics: "Основные разделы",
-        connectWithMe: "Связь и социальные сети",
-        socialDesc: "По вопросам, предложениям и сотрудничеству вы можете связаться через:",
-        copyright: "",
-        theory: "Теория",
-        theorySubtitle: "Практическое применение и анализ",
-        theoryTab: "Теория",
-        conceptTitle: "🎯 Концепция и Определение",
-        appTitle: "💡 Где и зачем применяется?",
-        complexityTitle: "⏱️ Анализ Сложности",
-        bestCase: "Лучший случай",
-        avgCase: "Средний случай",
-        worstCase: "Худший случай",
-        spaceComp: "Доп. память",
-        stepsTitle: "⚙️ Пошаговый Алгоритм",
-        prosTitle: "✅ Преимущества",
-        consTitle: "⚠️ Недостатки",
-        hideTheory: "Скрыть панель",
-        showTheory: "Показать теорию",
-        problemsBtn: "Сборник задач",
-        materialsBtn: "Материалы Лекций",
-        lectureBadge: "Материалы лекции",
-        downloadPptx: "Презентация (.pptx)",
-        downloadZip: "Все коды (.zip)",
-        showCppFiles: "Файлы C++",
-        modalTitle: "Презентации лекций и исходные коды",
-        modalDesc: "Презентации и исходные коды C++ для лекций 1–26.",
     }
 };
 
@@ -613,15 +442,13 @@ function renderTheoryPanel() {
 
 // ==================== INITIALIZATION ====================
 function init() {
-    langSelect.value = currentLang;
     const L = UI_DICT[currentLang] || UI_DICT['uz'];
     const brandText = document.querySelector('.brand-text');
     if (brandText && L.platformTitle) brandText.textContent = L.platformTitle;
-    document.title = (currentLang === 'uz' ? "Ma'lumotlar tuzilmasi va algoritmlar - KIUT" : (currentLang === 'ru' ? "Структуры данных и алгоритмы - KIUT" : "Data Structures & Algorithms - KIUT"));
+    document.title = "Ma'lumotlar tuzilmasi va algoritmlar - KIUT";
     initTheme();
     initTheoryPanel();
     initMaterialsModal();
-    initAssessmentModal();
     renderPrimaryNavbar();
     selectCategory(currentCategory);
     updateFooterLanguage();
@@ -670,23 +497,6 @@ themeToggle.addEventListener('click', () => {
     darkMode = !darkMode;
     localStorage.setItem('kiut_dsa_theme', darkMode ? 'dark' : 'light');
     initTheme();
-});
-
-langSelect.addEventListener('change', (e) => {
-    currentLang = e.target.value;
-    localStorage.setItem('kiut_dsa_lang', currentLang);
-    document.documentElement.lang = currentLang;
-    const L = UI_DICT[currentLang] || UI_DICT['uz'];
-    const brandText = document.querySelector('.brand-text');
-    if (brandText && L.platformTitle) brandText.textContent = L.platformTitle;
-    document.title = (currentLang === 'uz' ? "Ma'lumotlar tuzilmasi va algoritmlar - KIUT" : (currentLang === 'ru' ? "Структуры данных и алгоритмы - KIUT" : "Data Structures & Algorithms - KIUT"));
-    renderPrimaryNavbar();
-    renderSubNavbar();
-    updateTopicInfo();
-    renderControls();
-    updateCodeView();
-    updateFooterLanguage();
-    renderTheoryPanel();
 });
 
 // ==================== STATUS BADGE ====================
@@ -909,35 +719,6 @@ function toggleTopicCppList() {
     }
 }
 
-
-// ==================== ASSESSMENT MODAL CONTROLLER ====================
-function initAssessmentModal() {
-    const btn = document.getElementById('assessmentModalBtn');
-    if (btn) {
-        btn.addEventListener('click', openAssessmentModal);
-    }
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeAssessmentModal();
-    });
-}
-
-function openAssessmentModal() {
-    const modal = document.getElementById('assessmentModalBackdrop');
-    if (!modal) return;
-    modal.style.display = 'flex';
-    document.body.style.overflow = 'hidden';
-}
-
-function closeAssessmentModal(e) {
-    if (e && e.target && e.target !== e.currentTarget && !e.target.classList.contains('materials-modal-close')) return;
-    const modal = document.getElementById('assessmentModalBackdrop');
-    if (!modal) return;
-    modal.style.display = 'none';
-    const matModal = document.getElementById('materialsModalBackdrop');
-    if (!matModal || matModal.style.display === 'none') {
-        document.body.style.overflow = '';
-    }
-}
 
 function initMaterialsModal() {
     const btn = document.getElementById('materialsModalBtn');

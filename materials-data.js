@@ -14,13 +14,9 @@ const FEATURED_DOCUMENTS = [
         id: "student_guide_img",
         title: {
             uz: "Amaliy Masalalarni Yeçiş Yöriqnomasi (Infografika)",
-            en: "Student Assignment Guide (Infographic)",
-            ru: "Руководство по решению задач (Инфографика)"
         },
         desc: {
             uz: "Tartib raqam (N) bo'yicha masalani aniqlash, C++ da ishlash va baholanish bo'yicha ko'rsatma",
-            en: "Step-by-step visual instruction on identifying matching task and submission",
-            ru: "Пошаговая инструкция по определению своей задачи по номеру и защите работы"
         },
         image: "materials/documents/yoriqnoma-talaba.png",
         badge: "Yöriqnoma / Qöllanma"
@@ -29,13 +25,9 @@ const FEATURED_DOCUMENTS = [
         id: "problem_set",
         title: {
             uz: "Data Structures & Algorithms Masalalar Töplami",
-            en: "Data Structures & Algorithms Problem Set",
-            ru: "Сборник задач по структурам данных и алгоритмам"
         },
         desc: {
             uz: "KIUT 2-kurs talabalari uçun amaliy maşğulot, oraliq va yakuniy nazorat masalalari töplami (170 ta masala)",
-            en: "Practice problem set for midterm and final exams at KIUT (170 problems)",
-            ru: "Сборник практических задач для промежуточного и итогового контроля KIUT (170 задач)"
         },
         pdf: "materials/documents/Data structures and algorithms Masalalar Töplami.pdf",
         docx: "materials/documents/Data structures and algorithms Masalalar Töplami.docx",
@@ -45,13 +37,9 @@ const FEATURED_DOCUMENTS = [
         id: "textbook_uz",
         title: {
             uz: "Data Structures and Algorithms (O'zbekcha darslik)",
-            en: "Data Structures and Algorithms (Uzbek Textbook)",
-            ru: "Структуры данных и алгоритмы (Учебник на узбекском)"
         },
         desc: {
             uz: "Ma'ruzalar kursi böyiça töliq nazariy va amaliy öquv qöllanma",
-            en: "Complete theoretical and practical textbook for the course",
-            ru: "Полное теоретическое и практическое учебное пособие по курсу"
         },
         pdf: "materials/documents/DATA STRUCTURES AND ALGORTHMS_UZ.PDF",
         badge: "Asosiy Darslik"
@@ -60,13 +48,9 @@ const FEATURED_DOCUMENTS = [
         id: "grading_rubric",
         title: {
             uz: "Joriy nazorat baholaş mezoni (30 ball)",
-            en: "Continuous Assessment Grading Criteria (30 points)",
-            ru: "Критерии оценивания текущего контроля (30 баллов)"
         },
         desc: {
             uz: "KIUT talabalari uçun oraliq va joriy nazorat baholaş tartibi va mezonlari",
-            en: "Grading criteria and assessment rules for KIUT students",
-            ru: "Порядок и критерии текущего оценивания для студентов KIUT"
         },
         pdf: "materials/documents/Joriy nazorat baholaş mezoni (30 ball).pdf",
         badge: "Baholaş Mezoni"
@@ -79,8 +63,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "1,2-ma'ruza",
         title: {
             uz: "1,2-ma'ruza: Data structuresga kiriş",
-            en: "Lectures 1,2: Introduction to Data Structures",
-            ru: "1,2-лекция: Введение в структуры данных"
         },
         pptx: "materials/lectures/1,2-ma'ruza (Data structuresga kiriş).pptx",
         pptxName: "1,2-ma'ruza (Data structuresga kiriş).pptx",
@@ -94,8 +76,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "3,4-ma'ruza",
         title: {
             uz: "3,4-ma'ruza: Röyxatlar (Linked Lists)",
-            en: "Lectures 3,4: Linked Lists",
-            ru: "3,4-лекция: Связные списки"
         },
         pptx: "materials/lectures/3,4-ma'ruza (Röyxatlar).pptx",
         pptxName: "3,4-ma'ruza (Röyxatlar).pptx",
@@ -117,8 +97,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "5,6-ma'ruza",
         title: {
             uz: "5,6-ma'ruza: Steklar (Stacks)",
-            en: "Lectures 5,6: Stacks",
-            ru: "5,6-лекция: Стеки"
         },
         pptx: "materials/lectures/5,6-ma'ruza (Steklar).pptx",
         pptxName: "5,6-ma'ruza (Steklar).pptx",
@@ -139,8 +117,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "7,8-ma'ruza",
         title: {
             uz: "7,8-ma'ruza: Navbatlar va Deklar (Queues & Deques)",
-            en: "Lectures 7,8: Queues and Deques",
-            ru: "7,8-лекция: Очереди и деки"
         },
         pptx: "materials/lectures/7,8-ma'ruza (Navbatlar).pptx",
         pptxName: "7,8-ma'ruza (Navbatlar).pptx",
@@ -165,8 +141,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "9,10 & 11,12-ma'ruzalar",
         title: {
             uz: "9,10 & 11,12-ma'ruzalar: Saralaş algoritmlari (Sorting I & II)",
-            en: "Lectures 9-12: Sorting Algorithms (Part I & II)",
-            ru: "9-12 лекции: Алгоритмы сортировки (Часть I и II)"
         },
         pptx: "materials/lectures/9,10-ma'ruza (Saralaş algoritmlari I).pptx",
         pptxName: "9,10-ma'ruza (Saralaş algoritmlari I).pptx",
@@ -198,8 +172,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "13,14-ma'ruza",
         title: {
             uz: "13,14-ma'ruza: Rekursiya (Recursion)",
-            en: "Lectures 13,14: Recursion",
-            ru: "13,14-лекция: Рекурсия"
         },
         pptx: "materials/lectures/13,14-ma'ruza (Rekursiya).pptx",
         pptxName: "13,14-ma'ruza (Rekursiya).pptx",
@@ -222,8 +194,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "15,16-ma'ruza",
         title: {
             uz: "15,16-ma'ruza: Binar daraxtlar (Binary Trees)",
-            en: "Lectures 15,16: Binary Trees",
-            ru: "15,16-лекция: Бинарные деревья"
         },
         pptx: "materials/lectures/15,16-ma'ruza (Binar daraxtlar).pptx",
         pptxName: "15,16-ma'ruza (Binar daraxtlar).pptx",
@@ -246,8 +216,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "17,18-Ma'ruza",
         title: {
             uz: "17,18-Ma'ruza: Qidiruv algoritmlari (Searching Algorithms)",
-            en: "Lectures 17,18: Searching Algorithms",
-            ru: "17,18-лекция: Алгоритмы поиска"
         },
         pptx: "materials/lectures/17,18-Ma'ruza (Qidiruv algoritmlari).pptx",
         pptxName: "17,18-Ma'ruza (Qidiruv algoritmlari).pptx",
@@ -270,8 +238,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "19,20-ma'ruza",
         title: {
             uz: "19,20-ma'ruza: No-binar daraxtlar (General Trees)",
-            en: "Lectures 19,20: Non-Binary Trees",
-            ru: "19,20-лекция: Небинарные деревья"
         },
         status: "available",
         pptx: "materials/lectures/19,20-ma'ruza (No-binar daraxtlar).pptx",
@@ -294,8 +260,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "21,22-ma'ruza",
         title: {
             uz: "21,22-ma'ruza: Xeşlaş (Hashing)",
-            en: "Lectures 21,22: Hashing",
-            ru: "21,22-лекция: Хеширование"
         },
         status: "available",
         pptx: "materials/lectures/21,22-ma'ruza (Xeşlaş).pptx",
@@ -315,8 +279,6 @@ const LECTURE_MATERIALS = {
         lectureNum: "23..26-ma'ruzalar",
         title: {
             uz: "23..26-ma'ruzalar: Graflar va Qidiruv (Deykstra, Floyd)",
-            en: "Lectures 23-26: Graphs & Graph Algorithms",
-            ru: "23-26 лекции: Графы и алгоритмы на графах"
         },
         status: "available",
         pptx: "materials/lectures/23,24-ma'ruza (Graflar).pptx",

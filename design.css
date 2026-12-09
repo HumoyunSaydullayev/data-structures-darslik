@@ -109,7 +109,7 @@ h1, h2, h3, .brand-text, .topic-info-card h2, .topic-info-card h1, .theory-panel
     font-weight: 800 !important;
 }
 .brand-logo { border-radius: 8px; }
-.nav-btn-problems, .nav-btn-materials, #langSelect, #themeToggle {
+.nav-btn-problems, .nav-btn-materials, #themeToggle {
     background: var(--card-bg) !important; color: var(--text-color) !important;
     border: 1px solid var(--border-color) !important; border-radius: 10px !important;
     box-shadow: none !important;

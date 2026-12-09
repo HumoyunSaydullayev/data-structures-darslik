@@ -285,7 +285,7 @@
 
     // ---------- Yangi mavzular ----------
     const T = (uz, en, ru) => ({ uz, en, ru });
-    const same = s => ({ uz: s, en: s, ru: s });
+    const same = s => ({ uz: s });
     const theory = (title, concept, applications, time, space, steps) => ({
         title, concept: same(concept), applications: same(applications),
         complexity: { timeBest: time, timeAvg: time, timeWorst: time, space, notes: same("") },
